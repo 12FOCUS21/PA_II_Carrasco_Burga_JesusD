@@ -1,0 +1,35 @@
+/* border-box incluye el borde y el relleno en el ancho indicado. */
+* { box-sizing: border-box; }
+body {
+  margin: 0; /* Sin margen predeterminado alrededor del fondo. */
+  min-height: 100vh; /* Como mínimo, toda la altura de la ventana. */
+  font-family: system-ui, sans-serif; /* Fuente del sistema, con respaldo sin serifas. */
+  line-height: 1.6; /* Separación entre líneas relativa al tamaño de la letra. */
+  color: #35151b; /* Texto oscuro para contrastar con los fondos claros. */
+  background: linear-gradient(135deg, #fff1f2, #fecaca, #f87171); /* Fondo diagonal rojo degradado. */
+}
+header, main, footer {
+  max-width: 960px; /* Limita el ancho para facilitar la lectura. */
+  margin: 0 auto; /* Centra los contenedores horizontalmente. */
+  padding: 24px; /* Espacio interior en todos los lados. */
+}
+h1 { line-height: 1.2; /* Reduce la separación entre líneas del título. */ }
+section, aside {
+  margin-bottom: 24px; /* Separación exterior entre secciones. */
+  padding: 24px; /* Espacio entre el borde y el contenido. */
+  background-color: #fff8f8; /* Superficie clara para facilitar la lectura. */
+  border: 1px solid #fca5a5; /* Borde rojo suave y continuo. */
+  border-radius: 16px; /* Esquinas redondeadas. */
+}
+article + article {
+  margin-top: 24px; /* Separa artículos consecutivos de la misma sección. */
+  border-top: 1px solid #fecaca; /* Línea separadora entre artículos. */
+}
+a {
+  display: inline-block; /* Permite aplicar espaciado sin ocupar toda una línea. */
+  margin: 4px 16px 4px 0; /* Separación vertical y a la derecha. */
+  color: #8b1530; /* Color oscuro de enlaces. */
+  text-underline-offset: 3px; /* Aleja ligeramente el subrayado del texto. */
+}
+a:hover { color: #35151b; /* Color al pasar el puntero. */ }
+a:focus-visible { outline: 3px solid #8b1530; /* Hace visible el foco al navegar con teclado. */ }

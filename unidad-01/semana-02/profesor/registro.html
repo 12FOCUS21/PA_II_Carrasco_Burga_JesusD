@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<!-- Página de registro: formulario de contacto -->
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Contacto</title>
+	<!-- Hoja de estilos externa -->
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>	
+	<!-- Menú de navegación -->
+	<header id="cabecera">
+		<nav>
+			<ul>
+				<li><a href="index.html">Inicio</a></li>
+				<li><a href="historia.html">Historia</a></li>
+				<li><a href="registro.html">Registro</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<main>
+
+		<!-- Título principal con la clase titulo -->
+		<h1 class="titulo">Formulario de Registro</h1>
+		<p>Demostración: GitHub Pages no ejecuta PHP. No introduzcas datos personales ni contraseñas reales; este formulario no envía datos.</p>
+		<!-- En una aplicación con servidor se usaría action="procesar_registro.php" method="POST".
+		     Aquí se cancela el envío para que el ejemplo funcione como demostración estática. -->
+		<form onsubmit="event.preventDefault()">
+			<input type="hidden" name="id" value="5">		
+			Nombre del alumno:
+			<input type="text" name="nombre"><br/>
+			Contraseña:
+			<input type="password" name="password"><br>
+			Modalidad:
+			<select name="modalidad">
+				<option value="virtual">Virtual</option>
+				<option value="presencial" selected>Presencial</option>
+			</select><br/>
+			Comentarios:
+			<textarea rows="5" cols="50" name="comentarios">Presentamos el periódico Institucional de la UNC “Gaceta Universitaria”, en su edición virtual.
+ 
+Mediante la publicación de este medio de información, damos a conocer los avances de la actual gestión encabezada por el Dr. Berardo Escalante Zumaeta, Rector de esta universidad. Además de temas de investigación, académicos, responsabilidad social, bienestar universitario, infraestructura, actualidad de las facultades y filiales.
+ 
+Esta edición puede obtenerla de manera virtual ingresando a nuestra Fan Page de Facebook y en el botón de la parte inferior. Asimismo, a la familia universitaria se les enviará a los correos institucionales.</textarea><br/>
+			<button type="submit">Enviar</button>
+			<br/>
+			<button type="reset">Limpiar</button>
+
+		</form>
+	</main>
+</body>
+</html>

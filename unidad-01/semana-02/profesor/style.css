@@ -1,0 +1,104 @@
+/* Hoja compartida por index.html, historia.html y registro.html.
+   Adaptación de estudio: comentarios y fondo degradado.
+   Cada regla tiene un selector y declaraciones propiedad: valor;. */
+
+/* Universal: selecciona todos los elementos; especificidad cero. */
+* {
+    /* El navegador intenta usar las fuentes en este orden; sans-serif es el respaldo genérico. */
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/* Tipo: todos los párrafos, incluso si también tienen clase o ID. */
+p {
+    font-size: 16px; /* Tamaño de la letra: 16 píxeles CSS. */
+}
+
+body {
+    min-height: 100vh; /* Altura mínima igual a la ventana; puede crecer con el contenido. */
+    margin: 0; /* Quita el margen predeterminado del cuerpo. */
+    background-color: #fff1f2; /* Color de respaldo, debajo de la imagen del fondo. */
+    background-image: linear-gradient(135deg, #fff1f2, #fca5a5, #ef4444); /* De claro a rojo, de arriba-izquierda a abajo-derecha. */
+}
+
+/* ID: el elemento que tiene id="cabecera". */
+#cabecera {
+    background-color: orangered; /* Fondo propio de la cabecera: tapa el degradado en esta zona. */
+    padding: 10px; /* Espacio interior en los cuatro lados. */
+}
+
+/* Espacios: selecciona los ul descendientes de nav dentro de #cabecera.
+   El estilo se declara en ul, no en los tres elementos por separado. */
+#cabecera nav ul {
+    list-style: none; /* Elimina las viñetas; los li heredan esta propiedad. */
+    margin: 0; /* Elimina el espacio exterior predeterminado de la lista. */
+    padding: 0; /* Elimina el relleno interior, incluida la sangría. */
+}
+
+#cabecera nav ul li {
+    display: inline; /* Los elementos participan en una línea, en vez de ocupar cada uno un bloque. */
+    margin-right: 15px; /* Separa cada elemento del siguiente hacia la derecha. */
+}
+
+#cabecera nav ul li a {
+    color: white; /* Color del texto de los enlaces del menú. */
+}
+
+/* Pseudoclase: coincide mientras el puntero está sobre el enlace. */
+#cabecera nav ul li a:hover {
+    color: black; /* Cambia el texto del enlace al pasar el ratón. */
+}
+
+/* Clase: cualquier elemento con class="titulo". */
+.titulo {
+    color: #8B1A1A; /* Rojo oscuro para el texto. */
+    text-align: center; /* Centra el contenido de texto horizontalmente. */
+    letter-spacing: 2px; /* Añade separación entre caracteres. */
+}
+
+h2 {
+    color: #8B1A1A; /* Esta declaración pierde frente a la siguiente regla para h2. */
+}
+
+/* Comas: agrupa tres selectores independientes. */
+h2, h3, h4 {
+    color: #1a8b42; /* Verde; para h2 gana por aparecer después con igual especificidad. */
+}
+
+h1 {
+    color: aqua; /* Se aplica a h1, salvo que gane una regla como .titulo. */
+}
+
+/* > exige que el padre inmediato del h1 sea main. */
+main > h1 {
+    text-decoration: underline; /* Subraya el título. */
+    text-decoration-thickness: 3px; /* Grosor de la línea del subrayado. */
+    text-underline-offset: 6px; /* Distancia entre el texto y el subrayado. */
+    font-weight: 900; /* Grosor de letra muy alto, según los pesos disponibles en la fuente. */
+}
+
+/* + selecciona la imagen que es el siguiente elemento hermano de un p.
+   No selecciona todas las imágenes posteriores; los espacios de HTML no afectan. */
+p + img {
+    width: 400px; /* Ancho deseado de la imagen. */
+    max-width: 100%; /* Impide que supere el ancho disponible de su contenedor. */
+    height: auto; /* Calcula la altura conservando la proporción de la imagen. */
+}
+
+/* Atributo: input cuyo atributo name vale exactamente "nombre". */
+input[name="nombre"] {
+    color: red; /* Texto escrito en ese campo; no cambia la etiqueta ni el fondo. */
+}
+
+h1:hover {
+    color: red; /* Al pasar el puntero gana sobre .titulo:
+                  h1:hover tiene especificidad (0,1,1) y .titulo tiene (0,1,0). */
+}
+
+/* Párrafos dentro del elemento con id="recordatorio". */
+#recordatorio p {
+    text-align: center; /* Centra el texto del párrafo. */
+    font-weight: bold; /* Solicita negrita (habitualmente peso 700). */
+    font-style: italic; /* Solicita una variante cursiva de la fuente. */
+    border-left: 5px solid red; /* Borde izquierdo rojo, continuo, de 5 píxeles. */
+    border-radius: 5px; /* Redondea las esquinas de la caja del párrafo. */
+}

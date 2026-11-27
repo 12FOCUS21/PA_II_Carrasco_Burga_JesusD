@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Alan Turing - Contacto</title>
+	<!-- Hoja de estilos externa -->
+	<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+	<header id="cabecera">
+		<h1 class="titulo">Alan Turing</h1>
+		<nav>
+			<ul>
+				<li><a href="index.html">Biografía</a></li>
+				<li><a href="aportes.html">Aportes</a></li>
+				<li><a href="contacto.html">Contacto</a></li>
+			</ul>
+		</nav>
+	</header>
+	<hr>
+	<main>
+		<h2>Contacto con el desarrollador</h2>
+		<p>Demostración: no se envían datos. No introduzcas información personal real.</p>
+		<!-- Se conserva la estructura de práctica; el envío se cancela en esta vista estática. -->
+		<form onsubmit="event.preventDefault()">
+			Nombre:
+			<input type="text" name="nombre" required><br/>
+			Correo:
+			<input type="email" name="correo" required><br/>
+			Motivo:
+			<select name="motivo">
+				<option value="consulta">Consulta</option>
+				<option value="sugerencia" selected>Sugerencia</option>
+			</select><br/>
+			Mensaje:
+			<textarea rows="5" cols="50" name="mensaje" required></textarea><br/>
+			<button type="submit">Enviar</button>
+			<button type="reset">Limpiar</button>
+		</form>
+	</main>
+	<hr>
+	<footer>
+		<p>Actividad de Programación Aplicada II - Semana 1.</p>
+	</footer>
+</body>
+</html>
