@@ -4,7 +4,7 @@ Repositorio de aprendizaje de **Programación Aplicada II**, organizado por unid
 
 ## Visualizar los ejercicios
 
-**[Abrir el índice web](https://12focus21.github.io/Programacion-AplicadaII/)** · [Explorar el código](unidad-01/)
+**[Abrir el índice web](https://12focus21.github.io/PA_II_Carrasco_Burga_JesusD/)** · [Explorar el código](unidad-01/)
 
 Los enlaces web estarán disponibles cuando termine la publicación de GitHub Pages.
 
@@ -13,8 +13,9 @@ Los enlaces web estarán disponibles cuando termine la publicación de GitHub Pa
 | Semana | Material | Código | Vista web |
 | --- | --- | --- | --- |
 | 1 | Ejemplo simple del profesor | Pendiente de identificar el archivo original | Pendiente |
-| 1 | Actividad: Alan Turing (biografía, aportes y contacto) | [Actividad](unidad-01/semana-01/actividad/) | [Ver actividad](https://12focus21.github.io/Programacion-AplicadaII/unidad-01/semana-01/actividad/) |
-| 2 | Ejemplo del profesor: HTML, historia y registro; selectores CSS | [Profesor](unidad-01/semana-02/profesor/) | [Ver ejemplo](https://12focus21.github.io/Programacion-AplicadaII/unidad-01/semana-02/profesor/) |
+| 1 | Actividad: Alan Turing (biografía, aportes y contacto) | [Actividad](unidad-01/semana-01/actividad/) | [Ver actividad](https://12focus21.github.io/PA_II_Carrasco_Burga_JesusD/unidad-01/semana-01/actividad/) |
+| 2 | Ejemplo del profesor: HTML, historia y registro; selectores CSS | [Profesor](unidad-01/semana-02/profesor/) | [Ver ejemplo](https://12focus21.github.io/PA_II_Carrasco_Burga_JesusD/unidad-01/semana-02/profesor/) |
+| 3 | Laboratorio de Bootstrap 5: rejilla, tarjetas, horarios y modal | [Laboratorio](unidad-01/semana-03/) | [Ver página del curso](https://12focus21.github.io/PA_II_Carrasco_Burga_JesusD/unidad-01/semana-03/lab/curso.html) |
 
 ### Temas para repasar en la semana 2
 
@@ -33,12 +34,15 @@ unidad-01/
 ├── semana-01/
 │   ├── README.md
 │   └── actividad/
-└── semana-02/
+├── semana-02/
+│   ├── README.md
+│   └── profesor/
+└── semana-03/
     ├── README.md
-    └── profesor/
+    └── lab/
 ```
 
-Las próximas unidades y semanas se incorporarán cuando tengan material, manteniendo la separación entre `profesor/` y `actividad/`.
+Las próximas unidades y semanas se incorporarán cuando tengan material, manteniendo la separación entre ejemplos del `profesor/`, ejercicios de `actividad/` y prácticas de `lab/`.
 
 ## Ejecutar en tu equipo
 
